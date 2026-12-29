@@ -1,0 +1,39 @@
+:root{--bg:#071a2b;--card:#0e2942;--tx:#e8f1f8;--mu:#9db6cc;--a:#38d6c4}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:16px/1.7 Sora,system-ui,sans-serif}a{color:var(--a)}
+nav{position:fixed;top:0;width:100%;z-index:5;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 6%;background:#071a2be6}
+nav a{text-decoration:none;margin-right:16px;font-size:14px}
+header{min-height:100vh;display:flex;align-items:center;padding:100px 6% 60px;position:relative;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55}header div{position:relative}
+h1{font-size:clamp(2.4rem,9vw,6.5rem);line-height:1.1;font-weight:800}h1 span{display:block}header p{color:var(--mu);margin:20px 0 28px}
+.btn{display:inline-block;padding:11px 24px;margin:4px 0;border:2px solid var(--a);border-radius:6px;background:var(--a);color:var(--bg);text-decoration:none;font-weight:600;transition:transform .2s}
+.btn.o{background:transparent;color:var(--a)}.btn:hover{transform:translateY(-3px)}
+main{max-width:920px;margin:auto;padding:0 6%}section{padding:80px 0 0;scroll-margin-top:30px}section:last-child{padding-bottom:80px}
+h2{font-size:2rem;margin-bottom:24px}h3{font-size:1.05rem}p{margin-bottom:14px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.t{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:10px}.t li{background:var(--card);padding:4px 12px;border-radius:20px;font-size:13px;transition:.2s}.t li:hover{background:var(--a);color:var(--bg)}
+.p{border-bottom:1px solid #254663}summary{cursor:pointer;padding:20px 0;font-size:1.15rem;font-weight:600;transition:.25s}summary:hover{color:var(--a);padding-left:10px}
+.p div{padding-bottom:22px;color:var(--mu)}.p[open] div{animation:in .4s ease}@keyframes in{from{opacity:0;transform:translateY(-10px)}}
+figure img{width:100%;border-radius:8px;transition:transform .3s}figure img:hover{transform:scale(1.04)}figcaption{font-size:13px;color:var(--mu)}
+ol{list-style:none;border-left:2px solid var(--a)}ol li{padding:0 0 28px 22px}ol b{color:var(--a)}ol p{color:var(--mu);margin:0}
+.js .r{opacity:0;translate:0 24px;transition:opacity .6s,translate .6s}.js .r.on{opacity:1;translate:0 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .r{opacity:1;translate:none}}
+
+/* Professional layer */
+body{background:radial-gradient(900px at var(--mx,70%) var(--my,10%),#12385a 0,transparent 60%) fixed,var(--bg)}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--a);transform-origin:0 0;transform:scaleX(0);z-index:9}
+nav{backdrop-filter:blur(10px);border-bottom:1px solid #254663}nav a.on{color:#fff;border-bottom:2px solid var(--a)}
+header{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-content:center;gap:40px}
+h1{font-size:clamp(2.4rem,6vw,5rem)}
+aside{position:relative;background:#04111dee;border:1px solid #254663;border-radius:12px;padding:18px 22px;box-shadow:0 30px 60px #0008}
+aside i{display:inline-block;width:11px;height:11px;border-radius:50%;background:#35587a;margin-right:6px}
+pre{font:14px/1.9 ui-monospace,Consolas,monospace;white-space:pre-wrap;min-height:16em;margin-top:10px;color:var(--a)}
+main{max-width:1080px}h2::after{content:"";display:block;width:56px;height:4px;background:var(--a);margin-top:6px}
+.g>div,figure,.p,#contact{background:#0e2942cc;border:1px solid #254663;border-radius:12px;padding:20px}
+.g>div{transition:border-color .3s,translate .6s,opacity .6s}.g>div:hover{border-color:var(--a)}.t li{background:#173a5c}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;align-items:start}
+.p{padding:0 22px}.p:hover,.p[open]{border-color:var(--a)}summary:hover{padding-left:0}.p[hidden]{display:none}
+.f{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}.f button{font:inherit;font-size:14px;padding:6px 16px;border-radius:20px;border:1px solid var(--a);background:none;color:var(--tx);cursor:pointer}
+.f button[aria-pressed=true]{background:var(--a);color:var(--bg)}
+em{font:400 12px Sora,sans-serif;font-style:normal;border:1px solid var(--a);color:var(--a);border-radius:20px;padding:2px 10px;margin-left:8px;white-space:nowrap}
+#contact{margin:80px 0;scroll-margin-top:80px;padding:32px}
